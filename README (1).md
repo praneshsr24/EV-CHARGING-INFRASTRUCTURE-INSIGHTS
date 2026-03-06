@@ -1,4 +1,4 @@
-# Ev-Charging-Analysis--Python-Pandas-
+# Ev-Charging-Infrastructure-Insghts--Python-Pandas-
 About the Project
 In this project, I analyzed EV charging session data to understand charging patterns, vehicle model usage, and daily charging trends.
 The objective was to explore how electric vehicle users interact with charging infrastructure and identify meaningful insights using data analysis techniques.
